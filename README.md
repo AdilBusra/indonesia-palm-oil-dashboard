@@ -3,10 +3,10 @@
 End-to-end data analysis project and interactive **Looker Studio** dashboard exploring Indonesian plantation production from **2020 to 2023** using data from Badan Pusat Statistik (BPS).
 
 ## Live Dashboard & Report
-- **Interactive Dashboard:** [View on Looker Studio](PASTE_YOUR_LOOKER_STUDIO_LINK_HERE)
+- **Interactive Dashboard:** [View on Looker Studio](https://datastudio.google.com/reporting/e657a28c-33e0-43c8-b788-d2e943001fc3)
 - **Analytical Report:** [View PDF Report](./Analisis%20Produksi%20Kelapa%20Sawit%20Indonesia%20(2020–2023).pdf)
 
-![Dashboard Preview](./dashboard-preview.png)
+![Dashboard Preview](./Indonesian_Palm_Oil_Production_Dashboard_(2020_2023).png)
 
 ## Dataset Overview
 - **Source:** Badan Pusat Statistik (BPS) — Produksi Tanaman Perkebunan
